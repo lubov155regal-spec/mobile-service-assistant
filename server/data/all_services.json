@@ -1,0 +1,998 @@
+{
+  "plans": [
+    {
+      "PID": 101,
+      "operator": "Orange",
+      "name": "Yoxo paušál",
+      "price": 18.45,
+      "dataServices": {
+        "baseDataAllowance": "50 GB",
+        "speedAfterFUP": "1 Mbit/s",
+        "hasUnlimitedOption": true,
+        "additionalFeatures": [
+          "3 GB navyše za každý rok využívania Paušálu Plus",
+          "možnosť dokúpiť ďalších 5 GB len za 5,13 €",
+          "#datujcelyden: Nekonečné dáta na zvyšok dňa",
+          "Predaj alebo kúpa dát cez Yoxo market"
+        ],
+        "fiveG": true,
+        "euRoaming": "podľa regulácie"
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné volania v SR a v EÚ",
+        "internationalCalls": {
+          "price": 0.03,
+          "zones": ["EÚ", "Zóna 1"],
+          "unit": "minúta"
+        }
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR/EÚ/Zóna 1",
+        "mms": "Nekonečné v SR/EÚ/Zóna 1"
+      },
+      "bonuses": {
+        "commitment": {
+          "24 mesiacov": {
+            "type": "Bonus na zariadenie",
+            "value": "10 €"
+          },
+          "12 mesiacov": {
+            "type": "Bonusové dáta",
+            "value": "5 GB mesačne"
+          }
+        },
+        "additional": [
+          "Bezplatná aktivácia služby Online ochrana Basic",
+          "Bonus 10 € na zariadenie pri 24 mesačnej viazanosti alebo 5 GB navyše pri 12 mesačnej viazanosti"
+        ]
+      },
+      "Info":{
+        "requirement": "S kartou ISIC/ITIC/EURO<26"
+      }
+    },
+    {
+      "PID": 102,
+      "operator": "Orange",
+      "name": "Základný paušál",
+      "price": 19.47,
+      "priceNote": "s viazanosťou",
+      "dataServices": {
+        "baseDataAllowance": "5 GB",
+        "speedAfterFUP": "128 Kbit/s",
+        "additionalFeatures": [
+          "500 MB navyše za každý rok využívania Paušálu Plus",
+          "možnosť dokúpiť ďalších 5 GB len za 5,13 €"
+        ],
+        "fiveG": true,
+        "euRoaming": "podľa regulácie"
+      },
+      "voiceServices": {
+        "minutes": "200 minút v SR a v EÚ"
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR/EÚ/Zóna 1",
+        "mms": "Nekonečné v SR/EÚ/Zóna 1"
+      },
+      "bonuses": {
+        "commitment": {
+          "24 mesiacov": {
+            "type": "Bonus na zariadenie",
+            "value": "20 €"
+          }
+        },
+        "additional": [
+          "Bezplatná aktivácia služby Online ochrana Basic",
+          "Bezplatný prenos nespotrebovaných dát",
+          "Zľava pri viazanosti so zariadením alebo bez zariadenia",
+          "Bonus 20 € na zariadenie pri 24 mesačnej viazanosti"
+        ]
+      }
+    },
+    {
+      "PID": 103,
+      "operator": "Orange",
+      "name": "Stredný paušál",
+      "price": 25.62,
+      "priceNote": "s viazanosťou",
+      "dataServices": {
+        "baseDataAllowance": "10 GB",
+        "speedAfterFUP": "512 Kbit/s",
+        "additionalFeatures": [
+          "1 GB navyše za každý rok využívania Paušálu Plus",
+          "možnosť dokúpiť ďalších 5 GB len za 5,13 €"
+        ],
+        "fiveG": true,
+        "euRoaming": "podľa regulácie"
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné volania v SR a v EÚ",
+        "internationalCalls": {
+          "price": 0.03,
+          "zones": ["EÚ", "Zóna 1"],
+          "unit": "minúta"
+        }
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR/EÚ/Zóna 1",
+        "mms": "Nekonečné v SR/EÚ/Zóna 1"
+      },
+      "bonuses": {
+        "commitment": {
+          "24 mesiacov": {
+            "type": "Bonus na zariadenie",
+            "value": "60 €"
+          }
+        },
+        "additional": [
+          "Bezplatná aktivácia služby Online ochrana Basic",
+          "Bezplatné založenie skupiny Navzájom zadarmo",
+          "Bezplatný prenos nespotrebovaných dát",
+          "Zľava pri viazanosti so zariadením alebo bez zariadenia"
+        ]
+      }
+    },
+    {
+      "PID": 104,
+      "operator": "Orange",
+      "name": "Veľký paušál",
+      "price": 35.88,
+      "priceNote": "s viazanosťou",
+      "dataServices": {
+        "baseDataAllowance": "30 GB",
+        "speedAfterFUP": "1 Mbit/s",
+        "hasUnlimitedOption": true,
+        "additionalFeatures": [
+          "3 GB navyše za každý rok využívania Paušálu Plus",
+          "možnosť dokúpiť ďalších 5 GB len za 5,13 €"
+        ],
+        "fiveG": true,
+        "euRoaming": "podľa regulácie"
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné volania v SR a v EÚ",
+        "internationalCalls": {
+          "price": 0.03,
+          "zones": ["EÚ", "Zóna 1"],
+          "unit": "minúta"
+        }
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR/EÚ/Zóna 1",
+        "mms": "Nekonečné v SR/EÚ/Zóna 1"
+      },
+      "bonuses": {
+        "commitment": {
+          "24 mesiacov": {
+            "type": "Bonus na zariadenie",
+            "value": "170 €"
+          }
+        },
+        "additional": [
+          "Bezplatná aktivácia služby Online ochrana Basic",
+          "Bezplatné založenie skupiny Navzájom zadarmo",
+          "Zľava pri viazanosti so zariadením alebo bez zariadenia"
+        ]
+      }
+    },
+    {
+      "PID": 105,
+      "operator": "Orange",
+      "name": "Prémiový paušál",
+      "price": 46.13,
+      "priceNote": "s viazanosťou",
+      "dataServices": {
+        "baseDataAllowance": "200 GB",
+        "speedAfterFUP": "20 Mbit/s",
+        "hasUnlimitedOption": true,
+        "additionalFeatures": [
+          "viac rýchlych dát len za 5,13 €"
+        ],
+        "fiveG": true,
+        "euRoaming": "podľa regulácie"
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné volania v SR a v EÚ",
+        "internationalMinutes": {
+          "amount": 300,
+          "zones": ["EÚ", "Zóna 1"]
+        }
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR/EÚ/Zóna 1",
+        "mms": "Nekonečné v SR/EÚ/Zóna 1"
+      },
+      "bonuses": {
+        "commitment": {
+          "24 mesiacov": {
+            "type": "Bonus na zariadenie",
+            "value": "240 €"
+          }
+        },
+        "additional": [
+          "Bezplatná aktivácia služby Online ochrana Basic",
+          "Bezplatné založenie skupiny Navzájom zadarmo",
+          "Zľava pri viazanosti so zariadením alebo bez zariadenia"
+        ]
+      }
+    },
+    {
+      "PID": 201,
+      "operator": "Telekom",
+      "name": "Spojenie",
+      "price": 16.40,
+      "dataServices": {
+        "baseDataAllowance": "2 GB",
+        "bonusData": {
+          "online": "1 GB",
+          "commitment": "1 GB"
+        },
+        "speedAfterFUP": "512 Kb/s",
+        "additionalFeatures": [
+          "Vždy online - Nekonečné dáta s rýchlosťou do 512 Kb/s",
+          "500 MB roamingový balíček do sveta na 24 hodín",
+          "Každý mesiac navyše 1 GB online bonus za nákup v e-shope a 1 GB za viazanosť na 24 mesiacov"
+        ],
+        "fiveG": true,
+        "euRoaming": "s FUP"
+      },
+      "voiceServices": {
+        "minutes": "200 minút v SR a EÚ+"
+      },
+      "messaging": {
+        "sms": "200 SMS/MMS v SR a EÚ+",
+        "mms": "200 SMS/MMS v SR a EÚ+"
+      },
+      "bonuses": {
+        "commitment": {
+          "24 mesiacov": {
+            "type": "Bonusové dáta",
+            "value": "1 GB"
+          }
+        },
+        "additional": [
+          "Magenta 1 benefit: 2 GB dát, 200 minút, 200 SMS/MMS navyše, ",
+          "Magenta 1 benefit: Navzájom v spojení - bezplatné volania a SMS v skupine",
+          "Magio TV Štart: 10+ staníc, 7-dňový archív, Výber najobľúbenejších slovenských TV staníc",
+          "VOYO štart: 14 dní neobmedzený prístup, 5 videí každých 30 dní",
+          "Pri online nákupe zľava 10 € a vernostna zľava 10 € na zariadenie"
+        ]
+      }
+    },
+    {
+      "PID": 202,
+      "operator": "Telekom",
+      "name": "Relax",
+      "price": 24.60,
+      "dataServices": {
+        "baseDataAllowance": "6 GB",
+        "bonusData": {
+          "online": "1 GB",
+          "commitment": "2 GB"
+        },
+        "speedAfterFUP": "512 Kb/s",
+        "additionalFeatures": [
+          "Vždy online - Nekonečné dáta s rýchlosťou do 512 Kb/s",
+          "500 MB roamingový balíček do sveta na 24 hodín",
+          "Každý mesiac navyše 1 GB online bonus za nákup v e-shope a 2 GB za viazanosť na 24 mesiacov"
+        ],
+        "fiveG": true,
+        "euRoaming": "s FUP"
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ+"
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ+",
+        "mms": "Nekonečné v SR a EÚ+"
+      },
+      "bonuses": {
+        "commitment": {
+          "24 mesiacov": {
+            "type": "Bonusové dáta",
+            "value": "2 GB"
+          }
+        },
+        "additional": [
+          "Magenta 1 benefit: 6 GB dát",
+          "Magenta 1 benefit: darovanie 6 GB mesačne",
+          "Magenta 1 benefit: Navzájom v spojení - bezplatné volania a SMS v skupine",
+          "Magio TV Štart Plus: 35+ staníc, 7-dňový archív, prémiový športový, rozprávkový a dokumentárny obsah",
+          "VOYO štart: 14 dní neobmedzený prístup, 5 videí každých 30 dní",
+          "Pri online nákupe zľava 10 € a vernostna zľava 10 € na zariadenie"
+        ]
+      }
+    },
+    {
+      "PID": 203,
+      "operator": "Telekom",
+      "name": "Komplet",
+      "price": 32.80,
+      "dataServices": {
+        "baseDataAllowance": "15 GB",
+        "bonusData": {
+          "online": "1 GB"
+        },
+        "speedAfterFUP": "3 Mbit/s",
+        "additionalFeatures": [
+          "Nekonečné dáta s rýchlosťou do 3 Mbit/s",
+          "Možnosť sledovať videá v SD kvalite",
+          "500 MB roamingový balíček do sveta na 24 hodín",
+          "Každý mesiac navyše 1 GB online bonus za nákup v e-shope"
+        ],
+        "fiveG": true,
+        "euRoaming": "s FUP"
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ+"
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ+",
+        "mms": "Nekonečné v SR a EÚ+"
+      },
+      "bonuses": {
+        "commitment": {
+          "24 mesiacov": {
+            "type": "kupón na príslušenstvo",
+            "value": "30 €"
+          }
+        },
+        "additional": [
+          "Magenta 1 benefit: dvojnásobné dáta",
+          "Magenta 1 benefit: darovanie 15 GB mesačne",
+          "Magenta 1 benefit: Navzájom v spojení - bezplatné volania a SMS v skupine",
+          "Magio TV Štart Plus: 35+ staníc, 7-dňový archív, prémiový športový, rozprávkový a dokumentárny obsah",
+          "VOYO štart: 14 dní neobmedzený prístup, 5 videí každých 30 dní",
+          "Pri online nákupe zľava 10 € a vernostna zľava 10 € na zariadenie",
+          "Poistenie zariadenia za 7 € na zariadenie od 600 €"
+        ]
+      }
+    },
+    {
+      "PID": 204,
+      "operator": "Telekom",
+      "name": "Perfekt",
+      "price": 41.00,
+      "dataServices": {
+        "baseDataAllowance": "30 GB",
+        "bonusData": {
+          "online": "1 GB"
+        },
+        "speedAfterFUP": "10 Mbit/s",
+        "additionalFeatures": [
+          "Nekonečné dáta s rýchlosťou do 10 Mbit/s",
+          "Sledovanie videí a TV v HD kvalite",
+          "500 MB roamingový balíček do sveta na 24 hodín",
+          "Každý mesiac navyše 1 GB online bonus za nákup v e-shope"
+        ],
+        "fiveG": true,
+        "euRoaming": "s FUP"
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ+"
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ+",
+        "mms": "Nekonečné v SR a EÚ+"
+      },
+      "bonuses": {
+        "commitment": {
+          "24 mesiacov": {
+            "type": "kupón na príslušenstvo",
+            "value": "30 €"
+          }
+        },
+        "additional": [
+          "Magenta 1 benefit: dvojnásobné dáta",
+          "Magenta 1 benefit: darovanie 30 GB mesačne",
+          "Magenta 1 benefit: Navzájom v spojení - bezplatné volania a SMS v skupine",
+          "Magio TV Štart Plus: 35+ staníc, 7-dňový archív, prémiový športový, rozprávkový a dokumentárny obsah",
+          "VOYO štart: 14 dní neobmedzený prístup, 5 videí každých 30 dní",
+          "Pri online nákupe zľava 10 € a vernostna zľava 30 € na zariadenie",
+          "Poistenie zariadenia za 7 € na zariadenie od 600 €"
+        ]
+      }
+    },
+    {
+      "PID": 205,
+      "operator": "Telekom",
+      "name": "Nekonečno",
+      "price": 51.25,
+      "dataServices": {
+        "baseDataAllowance": "Nekonečné",
+        "speedAfterFUP": "Plná rýchlosť",
+        "additionalFeatures": [
+          "4K video streaming",
+          "500 MB roamingový balíček do sveta na 24 hodín"
+        ],
+        "fiveG": true,
+        "euRoaming": "s FUP"
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ+"
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ+",
+        "mms": "Nekonečné v SR a EÚ+"
+      },
+      "bonuses": {
+        "commitment": {
+          "24 mesiacov": {
+            "type": "kupón na príslušenstvo",
+            "value": "30 €"
+          }
+        },
+        "additional": [
+          "Magenta 1 benefit: dvojnásobné dáta",
+          "Magenta 1 benefit: darovanie 50 GB mesačne",
+          "Magenta 1 benefit: Navzájom v spojení - bezplatné volania a SMS v skupine",
+          "Magio TV Štart Extra: 50+ staníc, 7-dňový archív, prémiový športový, rozprávkový a dokumentárny obsah",
+          "VOYO štart: 14 dní neobmedzený prístup, 5 videí každých 30 dní",
+          "Pri online nákupe zľava 10 € a vernostna zľava 30 € na zariadenie",
+          "Poistenie zariadenia za 6 € na zariadenie od 400 €"
+        ]
+      }
+    },
+    {
+      "PID": 206,
+      "operator": "Telekom",
+      "name": "Pro",
+      "price": 82.00,
+      "dataServices": {
+        "baseDataAllowance": "Nekonečné",
+        "speedAfterFUP": "Plná rýchlosť",
+        "additionalFeatures": [
+          "4K video streaming",
+          "500 MB roamingový balíček do sveta na 24 hodín"
+        ],
+        "fiveG": true,
+        "euRoaming": "s FUP"
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ+"
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ+",
+        "mms": "Nekonečné v SR a EÚ+"
+      },
+      "bonuses": {
+        "commitment": {
+          "24 mesiacov": {
+            "type": "kupón na príslušenstvo",
+            "value": "30 €"
+          }
+        },
+        "additional": [
+          "Magenta 1 benefit: dvojnásobné dáta",
+          "Magenta 1 benefit: darovanie 80 GB mesačne",
+          "Magenta 1 benefit: Navzájom v spojení - bezplatné volania a SMS v skupine",
+          "Magio TV Štart Extra: 50+ staníc, 7-dňový archív, prémiový športový, rozprávkový a dokumentárny obsah",
+          "VOYO štart: 14 dní neobmedzený prístup, 5 videí každých 30 dní",
+          "Pri online nákupe zľava 10 € a vernostna zľava 30 € na zariadenie",
+          "Bezplatné poistenie zariadenia",
+          "Exkluzívna zľava na zariadenie vrátane vlajkových lodí"
+        ]
+      }
+    },
+    {
+      "PID": 301,
+      "operator": "O2",
+      "name": "Zakladny",
+      "price": 22.00,
+      "dataServices": {
+        "baseDataAllowance": "10 GB",
+        "fiveG": true,
+        "euRoaming": "podľa regulácie"
+      },
+      "voiceServices": {
+        "minutes": "200 minút v SR a EÚ"
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ",
+        "mms": "Nekonečné v SR a EÚ"
+      },
+      "bonuses": {
+        "entertainment": {
+          "subscriptionServices": {
+            "type": "zvýhodnené predplatné",
+            "availableServices": [
+              "Microsoft 365",
+              "SME.sk",
+              "Denník N",
+              "HBO Max"
+            ]
+          }
+        },
+        "deviceDiscount": {
+          "amount": 48,
+          "description": "Zľava na zariadenia"
+        }
+      }
+    },
+    {
+      "PID": 302,
+      "operator": "O2",
+      "name": "Pohodovy",
+      "price": 33.00,
+      "dataServices": {
+        "baseDataAllowance": "15 GB",
+        "fiveG": true,
+        "euRoaming": "podľa regulácie"
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ"
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ",
+        "mms": "Nekonečné v SR a EÚ"
+      },
+      "bonuses": {
+        "entertainment": {
+          "subscriptionServices": {
+            "type": "1 služba v cene paušálu",
+            "availableServices": [
+              "VOYO",
+              "O2 TV",
+              "Microsoft 365",
+              "SME.sk",
+              "Denník N"
+            ]
+          }
+        },
+        "deviceDiscount": {
+          "amount": 96,
+          "description": "Zľava na zariadenia"
+        }
+      }
+    },
+    {
+      "PID": 303,
+      "operator": "O2",
+      "name": "Bezstarostny",
+      "price": 39.00,
+      "dataServices": {
+        "baseDataAllowance": "Nekonečné",
+        "fiveG": true,
+        "euRoaming": "podľa regulácie"
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ"
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ",
+        "mms": "Nekonečné v SR a EÚ"
+      },
+      "bonuses": {
+        "entertainment": {
+          "subscriptionServices": {
+            "type": "1 služba v cene paušálu",
+            "availableServices": [
+              "Netflix",
+              "VOYO",
+              "O2 TV",
+              "Microsoft 365",
+              "SME.sk",
+              "Denník N"
+            ]
+          }
+        },
+        "deviceDiscount": {
+          "amount": 168,
+          "description": "Zľava na zariadenia"
+        },
+        "additional": [
+          "Ak neminiete 15 GB, vrátime vám 5 € každý mesiac"
+        ]
+      }
+    },
+    {
+      "PID": 401,
+      "operator": "4ka",
+      "name": "SLOBODA 100 + DÁTA NAVYŠE",
+      "price": 11.28,
+      "priceNote": "prvých 30 dní 4 €",
+      "dataServices": {
+        "baseDataAllowance": "12 GB",
+        "euDataAllowance": "8.42 GB",
+        "fiveG": true,
+        "additionalFeatures": [
+          "Po prečerpaní dát možnosť dátovať za 0.0144 €/MB"
+        ]
+      },
+      "voiceServices": {
+        "minutes": "100 minút v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "minúta",
+          "zones": ["SR", "EÚ"]
+        },
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "messaging": {
+        "sms": "100 SMS v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "SMS",
+          "zones": ["SR", "EÚ"]
+        }
+      },
+      "bonuses": {
+        "additional": [
+          "2 SIM za cenu jednej"
+        ]
+      }
+    },
+    {
+      "PID": 402,
+      "operator": "4ka",
+      "name": "SLOBODA 300 + DÁTA NAVYŠE",
+      "price": 15.38,
+      "priceNote": "prvých 30 dní 4 €",
+      "dataServices": {
+        "baseDataAllowance": "17 GB",
+        "fiveG": true,
+        "euDataAllowance": "8.42 GB",
+        "additionalFeatures": [
+          "Po prečerpaní dát možnosť dátovať za 0.0144 €/MB"
+        ]
+      },
+      "voiceServices": {
+        "minutes": "300 minút v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "minúta",
+          "zones": ["SR", "EÚ"]
+        },
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "messaging": {
+        "sms": "300 SMS v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "SMS",
+          "zones": ["SR", "EÚ"]
+        }
+      },
+      "bonuses": {
+        "additional": [
+          "2 SIM za cenu jednej"
+        ]
+      }
+    },
+    {
+      "PID": 403,
+      "operator": "4ka",
+      "name": "SLOBODA NEKONEČNO + DÁTA NAVYŠE",
+      "price": 23.58,
+      "priceNote": "prvých 30 dní 4 €",
+      "dataServices": {
+        "baseDataAllowance": "Nekonečné",
+        "fiveG": true,
+        "euDataAllowance": "8.42 GB",
+        "additionalFeatures": [
+          "Po prečerpaní dát v EÚ možnosť dátovať za 0.0144 €/MB"
+        ]
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ",
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ+"
+      },
+      "bonuses": {
+        "additional": [
+          "2 SIM za cenu jednej"
+        ]
+      }
+    },
+    {
+      "PID": 404,
+      "operator": "4ka",
+      "name": "SLOBODA DÁTA",
+      "price": 15.38,
+      "priceNote": "prvých 30 dní 4 €",
+      "dataServices": {
+        "baseDataAllowance": "Nekonečné v SR a EÚ+",
+        "fiveG": true,
+        "additionalFeatures": [
+          "Po prečerpaní dát v EÚ možnosť dátovať za 0.0144 €/MB"
+        ]
+      },
+      "voiceServices": {
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "minúta",
+          "zones": ["SR", "EÚ"]
+        },
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "bonuses": {
+        "additional": [
+          "2 SIM za cenu jednej"
+        ]
+      }
+    },
+    {
+      "PID": 405,
+      "operator": "4ka",
+      "name": "SLOBODA PRE MLADÝCH + DÁTA NAVYŠE",
+      "price": 14.35,
+      "priceNote": "10.25 € na 30 dní",
+      "dataServices": {
+        "baseDataAllowance": "20 GB",
+        "euDataAllowance": "11.69 GB",
+        "fiveG": true,
+        "additionalFeatures": [
+          "Po prečerpaní dát možnosť dátovať za 0.0144 €/MB"
+        ]
+      },
+      "voiceServices": {
+        "minutes": "50 minút v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "minúta",
+          "zones": ["SR", "EÚ"]
+        },
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "messaging": {
+        "sms": "50 SMS v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "SMS",
+          "zones": ["SR", "EÚ"]
+        }
+      },
+      "bonuses": {
+        "additional": [
+          "2 SIM za cenu jednej"
+        ]
+      }
+    },
+    {
+      "PID": 406,
+      "operator": "4ka",
+      "name": "ZDIEĽANÁ SLOBODA NEKONEČNO + DÁTA NAVYŠE",
+      "price": 21.53,
+      "priceNote": "od 4 € na prvých 30 dní pre JEDNÉHO až ŠTYROCH",
+      "dataServices": {
+        "baseDataAllowance": "Nekonečné",
+        "fiveG": true,
+        "euDataAllowance": "10.42 GB",
+        "isShared": true,
+        "additionalFeatures": [
+          "Po prečerpaní dát možnosť dátovať za 0.0144 €/MB"
+        ]
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ+",
+        "isShared": true,
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ",
+        "isShared": true
+      },
+      "bonuses": {
+       "additional": [
+          "2 SIM za cenu jednej",
+          "Zdieľaný nekonečný paušál pre 1 až 4 SIM karty"
+        ]
+      }
+    },
+    {
+      "PID": 407,
+      "operator": "4ka",
+      "name": "SLOBODA 100",
+      "price": 6.15,
+      "priceNote": "prvých 30 dní 4 €",
+      "dataServices": {
+        "baseDataAllowance": "2 GB",
+        "euDataAllowance": "2 GB",
+        "fiveG": true,
+        "additionalFeatures": [
+          "Po prečerpaní dát možnosť dátovať za 0.0144 €/MB"
+        ]
+      },
+      "voiceServices": {
+        "minutes": "100 minút v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "minúta",
+          "zones": ["SR", "EÚ"]
+        },
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "messaging": {
+        "sms": "100 SMS v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "SMS",
+          "zones": ["SR", "EÚ"]
+        }
+      },
+      "bonuses": {
+        "additional": [
+          "2 SIM za cenu jednej"
+        ]
+      }
+    },
+    {
+      "PID": 408,
+      "operator": "4ka",
+      "name": "SLOBODA 300",
+      "price": 10.25,
+      "priceNote": "prvých 30 dní 4 €",
+      "dataServices": {
+        "baseDataAllowance": "2 GB",
+        "euDataAllowance": "2 GB",
+        "fiveG": true,
+        "additionalFeatures": [
+          "Po prečerpaní dát možnosť dátovať za 0.0144 €/MB"
+        ]
+      },
+      "voiceServices": {
+        "minutes": "300 minút v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "minúta",
+          "zones": ["SR", "EÚ"]
+        },
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "messaging": {
+        "sms": "300 SMS v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "SMS",
+          "zones": ["SR", "EÚ"]
+        }
+      },
+      "bonuses": {
+        "additional": [
+          "2 SIM za cenu jednej"
+        ]
+      }
+    },
+    {
+      "PID": 409,
+      "operator": "4ka",
+      "name": "SLOBODA NEKONEČNO",
+      "price": 18.45,
+      "priceNote": "prvých 30 dní 4 €",
+      "dataServices": {
+        "baseDataAllowance": "2 GB",
+        "euDataAllowance": "2 GB",
+        "fiveG": true,
+        "additionalFeatures": [
+          "Po prečerpaní dát možnosť dátovať za 0.0144 €/MB"
+        ]
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ+",
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ+"
+      },
+      "bonuses": {
+        "additional": [
+          "2 SIM za cenu jednej"
+        ]
+      }
+    },
+    {
+      "PID": 410,
+      "operator": "4ka",
+      "name": "SLOBODA HLAS",
+      "price": 16.40,
+      "priceNote": "prvých 30 dní 4 €",
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ+",
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ+"
+      },
+      "bonuses": {
+        "additional": [
+          "2 SIM za cenu jednej"
+        ]
+      }
+    },
+    {
+      "PID": 411,
+      "operator": "4ka",
+      "name": "SLOBODA PRE MLADÝCH",
+      "price": 8.20,
+      "priceNote": "4.10 € na 30 dní",
+      "dataServices": {
+        "baseDataAllowance": "4 GB",
+        "euDataAllowance": "4 GB",
+        "fiveG": true,
+        "additionalFeatures": [
+          "Po prečerpaní dát možnosť dátovať za 0.0144 €/MB"
+        ]
+      },
+      "voiceServices": {
+        "minutes": "50 minút v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "minúta",
+          "zones": ["SR", "EÚ"]
+        },
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "messaging": {
+        "sms": "50 SMS v SR a EÚ",
+        "afterUsage": {
+          "price": 0.051,
+          "unit": "SMS",
+          "zones": ["SR", "EÚ"]
+        }
+      },
+      "bonuses": {
+        "additional": [
+          "2 SIM za cenu jednej"
+        ]
+      }
+    },
+    {
+      "PID": 412,
+      "operator": "4ka",
+      "name": "ZDIEĽANÁ SLOBODA NEKONEČNO",
+      "price": 16.40,
+      "priceNote": "od 4 € na prvých 30 dní pre JEDNÉHO až ŠTYROCH",
+      "dataServices": {
+        "baseDataAllowance": "4 GB",
+        "euDataAllowance": "4 GB",
+        "isShared": true,
+        "fiveG": true,
+        "additionalFeatures": [
+          "Po prečerpaní dát možnosť dátovať za 0.0144 €/MB"
+        ]
+      },
+      "voiceServices": {
+        "minutes": "Nekonečné v SR a EÚ+",
+        "isShared": true,
+        "specialFeatures": [
+          "Volania na čísla 4ky po 3. minúte zadarmo"
+        ]
+      },
+      "messaging": {
+        "sms": "Nekonečné v SR a EÚ+",
+        "isShared": true
+      },
+      "bonuses": {
+        "additional": [
+          "2 SIM za cenu jednej",
+          "Zdieľaný nekonečný paušál pre 1 až 4 SIM karty"
+        ]
+      }
+    }
+    
+  ]
+
+}

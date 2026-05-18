@@ -1,0 +1,50 @@
+{
+      "PID": 011,
+      "operator": "Orange",
+      "name": "Yoxo paušál",
+      "price": 18.45,
+      "dataServices": {
+        "baseDataAllowance": "50 GB",
+        "speedAfterFUP": "1 Mbit/s",
+        "hasUnlimitedOption": true,
+        "additionalFeatures": [
+          "3 GB navyše za každý rok využívania Paušálu Plus",
+          "možnosť dokúpiť ďalších 5 GB len za 5,13 €",
+          "#datujcelyden: Nekonečné dáta na zvyšok dňa"
+        ],
+        "fiveG": true,
+        "euRoaming": "podľa regulácie"
+      },
+      "voiceServices": {
+        "minutes": "nekonečné volania v SR a v EÚ",
+        "internationalCalls": {
+          "price": 0.03,
+          "zones": ["EÚ", "Zóna 1"],
+          "unit": "minúta"
+        }
+      },
+      "messaging": {
+        "sms": "nekonečné v SR/EÚ/Zóna 1",
+        "mms": "nekonečné v SR/EÚ/Zóna 1"
+      },
+      "bonuses": {
+        "commitment": {
+          "24months": {
+            "type": "device_bonus",
+            "value": "10 €"
+          },
+          "12months": {
+            "type": "data_bonus",
+            "value": "5 GB mesačne"
+          }
+        },
+        "additional": [
+          "Bezplatná aktivácia služby Online ochrana Basic",
+          "Predaj alebo kúpa dát cez Yoxo market",
+          "Bonus 10 € na zariadenie pri 24 mesačnej viazanosti alebo 5 GB navyše pri 12 mesačnej viazanosti"
+        ]
+      },
+      "Info":{
+        "requirement": "S kartou ISIC/ITIC/EURO<26"
+      }
+    },
